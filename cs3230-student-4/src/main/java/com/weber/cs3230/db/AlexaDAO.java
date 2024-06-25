@@ -19,7 +19,7 @@ public class AlexaDAO {
     @Value("${db.password}") private String dbPassword;
 
     public AlexaDAO() {
-        this.alexaAppID = "cs3230-student-4-5c0302076aeb";
+        this.alexaAppID = "cs3230-student-4";
     }
 
     public List<String> getAnswersForIntent(String intentName) {
