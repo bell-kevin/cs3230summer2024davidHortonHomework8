@@ -2,6 +2,9 @@
 
 # 
 
+curl -X POST -H "Content-Type: application/json" -d @request.json http://localhost:8080/alexa | jq
+
+
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
 
